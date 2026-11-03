@@ -1,16 +1,6 @@
 import mongoose from "mongoose";
 
-const UserSchema = new
-
-
-
-
-
-
-
-
-
-mongoose.Schema({
+const UserSchema = new mongoose.Schema({
   user_name: {
     type: mongoose.Schema.Types.String,
     require: true,
